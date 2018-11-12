@@ -1,3 +1,5 @@
+**Draft Brainstorming**
+
 * master -> our active development branch
 * releases -> bugfixes and version bumps, changelog changes occcur here
 * github_master -> tracks upstream master of AM
