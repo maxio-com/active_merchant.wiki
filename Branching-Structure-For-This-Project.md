@@ -1,9 +1,12 @@
 **Draft Brainstorming**
 
 * master -> our active development branch
-* releases -> bugfixes and version bumps, changelog changes occcur here
 * github_master -> tracks upstream master of AM
 
-this is roughly based on the ideas expressed in https://www.braintreepayments.com/blog/our-git-workflow/
+this is roughly based on the ideas expressed in https://www.braintreepayments.com/blog/our-git-workflow/.  The main difference is that we are pulling from upstream, and the article is pushing to upstream.
+
+We use tags on the repo to indicate the current released code, and chargify and conduit reference this tag when pulling in this gem.
+
+
 
 
